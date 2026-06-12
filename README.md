@@ -84,7 +84,7 @@ After running the pipeline, two artifacts are pushed to your Hugging Face accoun
 | DPO LoRA adapter | `https://huggingface.co/<HF_USERNAME>/DPO_fine_tuned_model` |
 
 ## Final Results
-![Comparison Results](assets/results.png)
+![Comparison Results](assets/comparision_result.png)
 
 ## References
 
