@@ -1,0 +1,19 @@
+# Core ML stack — install the bleeding-edge HF libraries as the notebook did.
+# For reproducibility you can pin these; the assignment used the git HEAD versions.
+git+https://github.com/huggingface/transformers.git
+git+https://github.com/huggingface/accelerate.git
+git+https://github.com/huggingface/peft.git
+git+https://github.com/huggingface/trl.git
+
+datasets
+tqdm
+pandas
+sentencepiece
+bitsandbytes
+torch
+
+# PairRM ranker
+git+https://github.com/yuchenlin/LLM-Blender.git
+
+# Optional: load HF token from a .env file
+python-dotenv
